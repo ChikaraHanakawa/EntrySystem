@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+dist/
+*.egg-info/
+
+# uv
+.python-version
+
+# C++ / CMake
+build/
+*.o
+*.a
+*.so
+*.dylib
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+database/**
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
